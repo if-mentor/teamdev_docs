@@ -10,6 +10,6 @@
 
 - [要件定義](REQUIREMENT_DEFINITION.md)
 - [ワイヤーフレーム](WIREFRAME.md)
-- [テーブル定義書/ER 図](TABLE.md)
+- [テーブル定義書 / ER図](./database/README.md)
 
 ※ 設計内容の中に不備などがあった際はご連絡ください。

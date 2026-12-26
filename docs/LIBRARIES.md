@@ -35,6 +35,7 @@
 | [npm](https://www.npmjs.com) | JavaScript・Node.js向けのパッケージ管理ツール |
 | [Storybook](https://storybook.js.org) | UIコンポーネントを独立した環境で開発・表示・検証するためのツール |
 | [Vite](https://ja.vite.dev) | 高速な開発サーバーとビルド機能を提供するフロントエンドビルドツール |
+| [Vitest](https://vitest.dev) | Viteを基盤とした高速なJavaScript／TypeScript向けテスティングフレームワーク |
 | [Postman](https://www.postman.com) | HTTPリクエストを送信してAPIの動作確認やレスポンスの検証を行うAPI開発・テストツール |
 
 ## ライブラリ / プラグイン
